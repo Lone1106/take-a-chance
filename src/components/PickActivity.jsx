@@ -41,13 +41,27 @@ export default function PickActivtiy() {
             icon="🍿"
             info="falls gerade was cooles läuft"
           />
-          <Activity text="Essen" icon="🍴" info="gehen oder kochen?" />
+          <Activity text="Essen" icon="🍴" info="gehen oder zusammen kochen?" />
           <Activity
             text="Park & Picknick"
             icon="🌳"
-            info="ich bring Zeugs mit"
+            info="ich bring alles an Zeugs mit"
           />
-          <Activity text="Konzert" icon="🎸" info="Klein, z.B. im Backstage" />
+          <Activity
+            text="Büchershoppen"
+            icon="📚"
+            info="In DKB, Nürnberg, o.Ä.?"
+          />
+          <Activity
+            text="Aktivität"
+            icon="🦋"
+            info="z.B. Schmetterlingshaus in DKB"
+          />
+          <Activity
+            text="Kombipack"
+            icon="❔"
+            info="Beliebige Kombi der Aktivitäten"
+          />
         </div>
       </form>
 

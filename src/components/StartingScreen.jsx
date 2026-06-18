@@ -12,9 +12,15 @@ export default function StartingScreen() {
         loading="lazy"
         className="size-32 mx-auto block mb-8 rounded-xl object-cover"
       />
-      <h2 className="text-4xl text-rose-700">
-        Darf ich dich nochmal ausführen?
-      </h2>
+      <div>
+        <h2 className="text-center text-4xl text-rose-700">
+          Das is jetzt zwar riskant....
+        </h2>
+        <p className="text-center md:max-w-lg md:mx-auto opacity-70 tracking-wide mt-3 leading-relaxed">
+          aber dürfte ich dich mal außerhalb unseres "Buchclub-Kontexts"
+          ausführen?
+        </p>
+      </div>
 
       <div className="mt-12 flex gap-4 items-center justify-center">
         <ButtonPrimary text="Yesss" />
