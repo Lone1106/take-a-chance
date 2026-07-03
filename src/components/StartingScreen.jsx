@@ -14,11 +14,10 @@ export default function StartingScreen() {
       />
       <div>
         <h2 className="text-center text-4xl text-rose-700">
-          Das is jetzt zwar riskant....
+          Find ich immer noch fraglich...
         </h2>
         <p className="text-center md:max-w-lg md:mx-auto opacity-70 tracking-wide mt-3 leading-relaxed">
-          aber dürfte ich dich mal außerhalb unseres "Buchclub-Kontexts"
-          ausführen?
+          aber ich darf dich anscheinend nochmal auf ein Date einladen?
         </p>
       </div>
 
