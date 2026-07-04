@@ -12,9 +12,11 @@ export default function LetsStart() {
         className="size-44 mx-auto block mb-8 rounded-xl object-cover"
       />
       <div>
-        <h2 className="text-center text-4xl text-rose-700">Hui</h2>
+        <h2 className="text-center text-4xl text-rose-700">
+          Du irritierst mich...
+        </h2>
         <p className="text-center md:max-w-lg md:mx-auto opacity-70 tracking-wide mt-3 leading-relaxed">
-          Na dann schauen wir mal.
+          ...hab ich das schon mal gesagt?
         </p>
       </div>
 
