@@ -14,9 +14,9 @@ export const answerData = signal({ date: "", time: "", activity: "" });
 
 export function App() {
   return (
-    <div className="min-h-svh p-4 flex items-center justify-stretch dots bg-black text-white">
+    <div className="min-h-svh p-4 flex items-center justify-stretch aurora bg-black text-white">
       <h1 className="sr-only">Take a chance date appointment maker</h1>
-      <div className="bg-black-900 border border-white/15 rounded-3xl p-10 md:p-16 relative overflow-hidden mx-auto max-w-3xl w-full">
+      <div className="bg-black-900/85 backdrop-blur-2xl border border-white/10 rounded-[2rem] p-8 sm:p-12 md:p-16 relative overflow-hidden mx-auto max-w-3xl w-full shadow-[0_25px_70px_-20px_rgba(0,0,0,0.7)]">
         <ProgressBar />
         <StartingScreen />
         <LetsStart />

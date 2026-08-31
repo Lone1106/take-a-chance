@@ -4,18 +4,18 @@ import { step } from "../app.jsx";
 
 export default function LetsStart() {
   return (
-    <div className={`${step.value !== 1 ? "hidden" : "block"}`}>
+    <div className={`${step.value !== 1 ? "step-hidden" : "step-visible"}`}>
       <img
         src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MW5xY2QwdmlvOXUyc2Yxbmtwc3h2ZXRtbTFlaHZvMnVkcjRpMXdzZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/aB8acJ0dByuGY/giphy.gif"
         alt="Suprised Squidward"
         loading="lazy"
-        className="size-44 mx-auto block mb-8 rounded-xl object-cover"
+        className="size-36 sm:size-44 mx-auto block mb-8 rounded-2xl object-cover ring-1 ring-white/10 shadow-lg shadow-black/40"
       />
       <div>
-        <h2 className="text-center text-4xl text-rose-700">
+        <h2 className="text-center text-4xl sm:text-5xl font-semibold bg-gradient-to-r from-rose-300 via-rose-400 to-rose-600 bg-clip-text text-transparent">
           Du irritierst mich...
         </h2>
-        <p className="text-center md:max-w-lg md:mx-auto opacity-70 tracking-wide mt-3 leading-relaxed">
+        <p className="text-center md:max-w-lg md:mx-auto text-white/55 tracking-wide mt-4 leading-relaxed">
           ...hab ich das schon mal gesagt?
         </p>
       </div>

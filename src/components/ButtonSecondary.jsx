@@ -28,7 +28,7 @@ export default function ButtonSecondary({ text }) {
             }
           : {}
       }
-      className="rounded-full text-sm px-5 py-2.5 border border-black-400 text-black-400"
+      className="rounded-full text-sm font-medium px-6 py-3 border border-white/15 bg-white/5 backdrop-blur-sm text-white/70 hover:text-white hover:border-white/25 transition-colors duration-300"
     >
       {text}
     </button>
