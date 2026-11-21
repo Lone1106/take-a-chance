@@ -51,7 +51,7 @@ export default function End() {
           </li>
         </ul>
         <div className="mt-8 flex justify-center items-center">
-          <ButtonPrimary text="Date absenden" func={sendMail} />
+          <ButtonPrimary text="Anfrage absenden" func={sendMail} />
         </div>
       </div>
     </div>
