@@ -16,10 +16,10 @@ export default function StartingScreen() {
       />
       <div>
         <h2 className="text-center text-4xl sm:text-5xl font-semibold bg-gradient-to-r from-rose-300 via-rose-400 to-rose-600 bg-clip-text text-transparent">
-          Find ich immer noch fraglich...
+          Keine Ahnung ob das ne gute Idee ist...
         </h2>
         <p className="text-center md:max-w-lg md:mx-auto text-white/55 tracking-wide mt-4 leading-relaxed">
-          aber ich darf dich anscheinend nochmal auf ein Date einladen?
+          aber wollen wir uns nicht einfach mal treffen?
         </p>
       </div>
 

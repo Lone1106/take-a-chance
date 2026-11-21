@@ -37,20 +37,24 @@ export default function PickActivtiy() {
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8 md:max-w-3/4 md:mx-auto">
           <Activity
-            text="Kino"
-            icon="🍿"
-            info="falls gerade was cooles läuft"
-          />
-          <Activity text="Essen" icon="🍴" info="gehen oder zusammen kochen?" />
-          <Activity
-            text="Park & Picknick"
-            icon="🌳"
-            info="Zeugs nach Absprache"
+            text="Café"
+            icon="☕"
+            info="gemütlich quatschen bei Kaffee & Kuchen"
           />
           <Activity
-            text="Leserunde"
-            icon="📚"
-            info="Lesen und null Kommunikation"
+            text="Spazieren"
+            icon="🚶"
+            info="frische Luft und in Ruhe reden"
+          />
+          <Activity
+            text="Weihnachtsmarkt"
+            icon="🎄"
+            info="Glühwein und gemütlich schlendern"
+          />
+          <Activity
+            text="Buchshoppen"
+            icon="📖"
+            info="durch Buchläden stöbern"
           />
           <Activity
             text="Gegenvorschlag"

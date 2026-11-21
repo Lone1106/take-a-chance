@@ -13,10 +13,10 @@ export default function LetsStart() {
       />
       <div>
         <h2 className="text-center text-4xl sm:text-5xl font-semibold bg-gradient-to-r from-rose-300 via-rose-400 to-rose-600 bg-clip-text text-transparent">
-          Du irritierst mich...
+          Das irritiert mich...
         </h2>
         <p className="text-center md:max-w-lg md:mx-auto text-white/55 tracking-wide mt-4 leading-relaxed">
-          ...hab ich das schon mal gesagt?
+          ...das wollte ich einfach mal gesagt haben.
         </p>
       </div>
 
