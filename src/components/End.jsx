@@ -31,7 +31,7 @@ export default function End() {
       />
       <div>
         <h2 className="text-center text-4xl md:text-5xl font-semibold bg-gradient-to-r from-rose-300 via-rose-400 to-rose-600 bg-clip-text text-transparent">
-          It's a Date!
+          It's a Plan!
         </h2>
 
         <ul className="border border-white/10 bg-white/[0.03] rounded-2xl text-sm mt-8 divide-y divide-white/10 overflow-hidden">
@@ -47,9 +47,7 @@ export default function End() {
             <span className="font-medium block text-white/40 mb-1 uppercase tracking-widest text-[11px]">
               Aktivität
             </span>
-            <span className="block text-base">
-              {answerData.value.activity}
-            </span>
+            <span className="block text-base">{answerData.value.activity}</span>
           </li>
         </ul>
         <div className="mt-8 flex justify-center items-center">
